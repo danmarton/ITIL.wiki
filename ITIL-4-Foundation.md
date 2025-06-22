@@ -1,22 +1,20 @@
-__Service Management__ = Set of _Org Functions_
+__Service Management__ = _Capabilities_
 
-- AS : _Services_
+- OF _Organization_ (source)
 
-- FOR : _Value Creation_ 
+- AS _Services_ (form)
 
-- TO : _Customers_
+- FOR _Value Creation_ (goal)
 
-### DEF Value
+- TO _Customers_ (recipient)
 
-__Perception__ of _Customer_ that _Something_ is
+__Value__ = _Perception_ OF _Something_ AS
 
 - Useful
 - Important
 - Good
 
-## 4 Dimensions
-
-More : [[4 Dimensions]]
+__[[4 Dimensions]]__
 
 - Info & Tech
 - Processes 
