@@ -8,11 +8,15 @@ __Service Management__ = _Capabilities_
 
 - TO _Customer_
 
-__Value__ = _Perception_ OF _Something_ AS
+__Value__ = _Perception_ 
 
-- Useful
-- Important
-- Good
+- OF _Service_
+
+- FROM _Supplier_
+
+- TO _Customer_
+
+- AS _Good_
 
 __[[4 Dimensions]]__
 
