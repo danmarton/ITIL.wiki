@@ -1,6 +1,6 @@
 [[Service Value System]]
 
-[[4 Dimensions]] = Info & Tech -> Processes -> Organization -> External Affairs
+[[4 Dimensions]] = Info & Tech --> Processes --> Organization --> External Affairs
 
 ### Definition : Service Management
 
