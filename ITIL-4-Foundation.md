@@ -12,8 +12,6 @@ __Value__ = _Perception_
 
 - OF _Service_
 
-- FROM _Supplier_
-
 - TO _Customer_
 
 - AS _Good_
