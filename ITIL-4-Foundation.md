@@ -2,7 +2,7 @@ __Service Management__ = Set of _Org Functions_
 
 - AS : _Services_
 
-- FOR : Value Creation_ 
+- FOR : _Value Creation_ 
 
 - TO : _Customers_
 
