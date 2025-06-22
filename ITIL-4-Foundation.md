@@ -1,12 +1,10 @@
-## DEF Service Management
+__Service Management__ = Set of _Org Functions_
 
->SET OF _Org Functions_
->
->>AS _Services_
->
->>FOR _Value Creation_ 
->
->>TO _Customers_
+- AS : _Services_
+
+- FOR : Value Creation_ 
+
+- TO : _Customers_
 
 ### DEF Value
 
