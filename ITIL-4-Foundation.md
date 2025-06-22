@@ -2,15 +2,11 @@
 
 [[4 Dimensions]] = Info & Tech, Processes, Organization, External Affairs
 
-__Service Management__ is a
+__Service Management__ = SET OF __Org Functions__ -> AS __Services__ -> FOR __Value Creation__ -> TO __Customers__
 
-| Definition  | OF | Service Management |
-| :---        |    :----:   |          ---: |
-| It's a Set  | OF | Special Organizational Capabilities |
-| Paragraph   | Text        | And more      |
-
+| WHAT IS | Service Management |
 | ---: | :--- |
-| SET OF | _Organizational Capabilities_ |
-| AS | _Services_ |
-| TO | _Create Value_ |
-| FOR | _Customers_ |
+| SET OF | Org Functions |
+| AS | Services |
+| FOR | Value Creation |
+| TO | Customers |
