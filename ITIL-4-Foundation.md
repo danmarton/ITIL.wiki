@@ -4,9 +4,9 @@
 
 __Service Management__ is a
 
-| Syntax      | Description | Test Text     |
+| Definition  | OF | Service Management |
 | :---        |    :----:   |          ---: |
-| Header      | Title       | Here's this   |
+| It's a Set  | OF | Special Organizational Capabilities |
 | Paragraph   | Text        | And more      |
 
 | ---: | :--- |
