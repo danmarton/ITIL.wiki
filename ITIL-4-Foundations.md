@@ -1,4 +1,5 @@
 [[Service Value System]]
+
 [[4 Dimensions]] = Info & Tech, Processes, Organization, External Affairs
 
 Service Management Definition: “set of specialized organizational capabilities for enabling value for customers in the form of services”
