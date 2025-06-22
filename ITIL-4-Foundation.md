@@ -10,11 +10,11 @@ __Service Management__ = _Capabilities_
 
 __Value__ = _Perception_ 
 
-- OF _Service_
+- OF _Quality_
+
+- IN _Service_
 
 - TO _Customer_
-
-- AS _Good_
 
 __[[4 Dimensions]]__
 
