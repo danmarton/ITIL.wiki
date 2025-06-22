@@ -4,12 +4,12 @@
 
 ### Service Management
 
->SET OF
-> 
->>__Org Functions__ AS __Services__
->>
+>SET OF __Org Functions__ 
+>
+>>AS __Services__
+>
 >>FOR __Value Creation__ 
->>
+>
 >>TO __Customers__
 
 | WHAT IS | Service Management |
