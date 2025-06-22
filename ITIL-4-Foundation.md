@@ -1,14 +1,20 @@
-## Definition : Service Management
+## DEF Service Management
 
->SET OF __Org Functions__ 
+>SET OF _Org Functions_
 >
->>AS __Services__
+>>AS _Services_
 >
->>FOR __Value Creation__ 
+>>FOR _Value Creation_ 
 >
->>TO __Customers__
+>>TO _Customers_
 
+###DEF Value
 
+__Perception__ of _Customer_ that _Something_ is
+
+- Useful
+- Important
+- Good
 
 ## 4 Dimensions
 
