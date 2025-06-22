@@ -1,12 +1,12 @@
-__Service Management__ = _Capabilities_
+__Service Management__ = _Capabilities_ 
 
-- OF _Organization_ (source)
+- OF _Organization_
 
-- AS _Services_ (form)
+- AS _Services_
 
-- FOR _Value Creation_ (goal)
+- FOR _Value Creation_
 
-- TO _Customers_ (recipient)
+- TO _Customer_
 
 __Value__ = _Perception_ OF _Something_ AS
 
