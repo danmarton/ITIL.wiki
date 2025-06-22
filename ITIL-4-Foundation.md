@@ -10,7 +10,7 @@
 
 ### 4 Dimensions
 
-Main : [[4 Dimensions]]
+More : [[4 Dimensions]]
 
 - Info & Tech
 - Processes 
