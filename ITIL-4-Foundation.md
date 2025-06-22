@@ -1,4 +1,4 @@
-### Definition : Service Management
+## Definition : Service Management
 
 >SET OF __Org Functions__ 
 >
@@ -8,7 +8,7 @@
 >
 >>TO __Customers__
 
-### 4 Dimensions
+## 4 Dimensions
 
 More : [[4 Dimensions]]
 
